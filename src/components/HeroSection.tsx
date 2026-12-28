@@ -28,32 +28,27 @@ export function HeroSection({ config }: HeroSectionProps) {
   return (
     <section
       id="hero"
-      className="hero-mesh relative overflow-hidden pb-16 pt-5 md:pb-24 md:pt-7"
+      className="hero-mesh relative overflow-x-clip pb-16 pt-4 md:pb-24 md:pt-6"
     >
       {/* Pure CSS GPU-friendly 3D Orbs */}
       <HeroFloatingOrbs />
 
-      {/* Top Glass Header with STAKY Demo Brand */}
+      {/* Top Glass Header with STAKY Store Brand — Always visible immediately (no opacity:0 initial state) */}
       {visibility.showHeaderBrand && (
-        <div className="relative z-20 mx-auto max-w-7xl px-5 sm:px-8">
-          <motion.header
-            initial={{ opacity: 0, y: -12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="glass-card flex items-center justify-between rounded-2xl px-4 py-3 sm:px-6 sm:py-3.5"
-          >
+        <div className="sticky top-3 z-40 mx-auto max-w-7xl px-4 sm:px-8">
+          <header className="glass-card flex items-center justify-between gap-2.5 rounded-2xl bg-white/95 px-3 py-2.5 sm:gap-4 sm:px-6 sm:py-3.5">
             {/* Agency Rectangular Logo & Name (Top Right in RTL) */}
-            <a href="#hero" className="flex items-center gap-3">
+            <a href="#hero" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
               {business.logoUrl ? (
-                <div className="flex items-center rounded-xl bg-white px-2.5 py-1.5 shadow-sm ring-1 ring-slate-200/70">
+                <div className="flex shrink-0 items-center rounded-xl bg-white px-2 py-1 shadow-sm ring-1 ring-slate-200/70 sm:px-2.5 sm:py-1.5">
                   <img
                     src={business.logoUrl}
                     alt={business.logoAlt || business.name}
-                    className="h-9 w-auto object-contain sm:h-11"
+                    className="h-8 w-auto max-w-[135px] object-contain sm:h-11 sm:max-w-[190px]"
                   />
                 </div>
               ) : (
-                <div className="staky-gradient-bg flex h-10 w-10 items-center justify-center rounded-xl text-base font-black text-white shadow-md shadow-purple-500/20">
+                <div className="staky-gradient-bg flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-base font-black text-white shadow-md shadow-purple-500/20 sm:h-10 sm:w-10">
                   {business.name.slice(0, 1)}
                 </div>
               )}
@@ -101,11 +96,11 @@ export function HeroSection({ config }: HeroSectionProps) {
             {/* Header Mini CTA */}
             <a
               href="#order"
-              className="staky-gradient-bg rounded-xl px-4 py-2 text-xs font-bold text-white shadow-md shadow-purple-500/20 transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:px-5 sm:py-2.5 sm:text-sm"
+              className="staky-gradient-bg shrink-0 whitespace-nowrap rounded-xl px-3.5 py-2 text-xs font-bold text-white shadow-md shadow-purple-500/20 transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:px-5 sm:py-2.5 sm:text-sm"
             >
               {product.heroCtaLabel}
             </a>
-          </motion.header>
+          </header>
         </div>
       )}
 
