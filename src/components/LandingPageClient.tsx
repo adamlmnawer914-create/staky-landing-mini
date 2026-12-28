@@ -59,7 +59,7 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
               aria-label="تواصل عبر واتساب مع STAKY Store"
             >
               <MessageCircle className="h-5 w-5" />
-              <span className="hidden sm:inline">اطلب صفحتك</span>
+              <span className="hidden sm:inline">اطلب صفحة الآن</span>
               <span className="font-latin text-xs font-black opacity-95">
                 {product.price} {product.currency}
               </span>

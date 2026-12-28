@@ -29,7 +29,7 @@ export const siteConfig: SiteConfig = {
     currency: "DH",
     oldPrice: "",
     discountLabel: "",
-    heroCtaLabel: "اطلب صفحة مثل هذه",
+    heroCtaLabel: "اطلب صفحة الآن",
     orderCtaLabel: "تواصل عبر واتساب مع STAKY Store",
     heroImage: {
       src: "/images/hero-product.jpg",
