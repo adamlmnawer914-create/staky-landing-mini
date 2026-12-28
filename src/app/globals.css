@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --staky-primary: #7c3aed;
+  --staky-secondary: #2563eb;
+  --staky-pink: #ec4899;
+  --staky-orange: #f97316;
+  --staky-yellow: #facc15;
+  --staky-bg: #ffffff;
+  --staky-text: #0f172a;
+  --staky-muted: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--staky-bg);
+  color: var(--staky-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Premium Colorful 3D Glassmorphism Surfaces */
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.86) 0%,
+    rgba(255, 255, 255, 0.62) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 20px 50px -18px rgba(124, 58, 237, 0.14),
+    0 8px 20px -10px rgba(15, 23, 42, 0.06),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 rgba(124, 58, 237, 0.05);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    0 10px 30px -10px rgba(124, 58, 237, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.staky-gradient-text {
+  background: linear-gradient(
+    120deg,
+    var(--staky-primary) 0%,
+    var(--staky-secondary) 28%,
+    var(--staky-pink) 62%,
+    var(--staky-orange) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.staky-gradient-bg {
+  background: linear-gradient(
+    125deg,
+    var(--staky-primary) 0%,
+    var(--staky-secondary) 38%,
+    var(--staky-pink) 72%,
+    var(--staky-orange) 100%
+  );
+}
+
+/* Soft subtle iridescent background mesh */
+.hero-mesh {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(124, 58, 237, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 88% 12%, rgba(59, 130, 246, 0.14) 0%, transparent 38%),
+    radial-gradient(circle at 78% 72%, rgba(236, 72, 153, 0.12) 0%, transparent 42%),
+    radial-gradient(circle at 20% 82%, rgba(249, 115, 22, 0.11) 0%, transparent 40%),
+    radial-gradient(circle at 52% 48%, rgba(250, 204, 21, 0.09) 0%, transparent 46%),
+    #ffffff;
+}
+
+.section-soft-mesh {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(124, 58, 237, 0.07) 0%, transparent 40%),
+    radial-gradient(circle at 15% 80%, rgba(236, 72, 153, 0.07) 0%, transparent 42%),
+    radial-gradient(circle at 55% 50%, rgba(59, 130, 246, 0.05) 0%, transparent 45%),
+    #fcfcff;
+}
+
+/* 3D Glossy Orb helpers */
+.orb-3d-purple {
+  background: radial-gradient(circle at 30% 28%, #e9d5ff 0%, #9333ea 45%, #4c1d95 100%);
+  box-shadow:
+    inset -8px -10px 20px rgba(46, 16, 101, 0.45),
+    inset 6px 6px 14px rgba(255, 255, 255, 0.75),
+    0 20px 40px -12px rgba(124, 58, 237, 0.42);
+}
+
+.orb-3d-orange {
+  background: radial-gradient(circle at 30% 28%, #fef08a 0%, #f97316 50%, #ec4899 100%);
+  box-shadow:
+    inset -8px -10px 20px rgba(190, 24, 93, 0.35),
+    inset 6px 6px 14px rgba(255, 255, 255, 0.8),
+    0 18px 36px -12px rgba(249, 115, 22, 0.38);
+}
+
+.orb-3d-blue {
+  background: radial-gradient(circle at 30% 28%, #e0f2fe 0%, #3b82f6 48%, #6366f1 100%);
+  box-shadow:
+    inset -6px -8px 18px rgba(49, 46, 129, 0.35),
+    inset 5px 5px 12px rgba(255, 255, 255, 0.82),
+    0 18px 36px -12px rgba(59, 130, 246, 0.35);
+}
+
+.orb-3d-glass {
+  background: radial-gradient(
+    circle at 30% 25%,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(255, 255, 255, 0.38) 55%,
+    rgba(196, 181, 253, 0.25) 100%
+  );
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    inset 4px 6px 14px rgba(255, 255, 255, 0.9),
+    inset -6px -8px 16px rgba(124, 58, 237, 0.14),
+    0 20px 44px -16px rgba(124, 58, 237, 0.22);
+}
+
+/* Subtle glossy sheen animation for CTA button */
+@keyframes sheen {
+  0% {
+    transform: translateX(120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(-220%) skewX(-18deg);
+  }
+}
+
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transform: translateX(120%) skewX(-18deg);
+  pointer-events: none;
+}
+
+.btn-sheen:hover::after {
+  animation: sheen 0.85s ease-out;
+}
