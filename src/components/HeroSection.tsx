@@ -28,84 +28,13 @@ export function HeroSection({ config }: HeroSectionProps) {
   return (
     <section
       id="hero"
-      className="hero-mesh relative overflow-x-clip pb-16 pt-4 md:pb-24 md:pt-6"
+      className="hero-mesh relative overflow-x-clip pb-16 pt-24 sm:pt-28 md:pb-24 md:pt-32"
     >
       {/* Pure CSS GPU-friendly 3D Orbs */}
       <HeroFloatingOrbs />
 
-      {/* Top Glass Header with STAKY Store Brand — Always visible immediately (no opacity:0 initial state) */}
-      {visibility.showHeaderBrand && (
-        <div className="sticky top-3 z-40 mx-auto max-w-7xl px-4 sm:px-8">
-          <header className="glass-card flex items-center justify-between gap-2.5 rounded-2xl bg-white/95 px-3 py-2.5 sm:gap-4 sm:px-6 sm:py-3.5">
-            {/* Agency Rectangular Logo & Name (Top Right in RTL) */}
-            <a href="#hero" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
-              {business.logoUrl ? (
-                <div className="flex shrink-0 items-center rounded-xl bg-white px-2 py-1 shadow-sm ring-1 ring-slate-200/70 sm:px-2.5 sm:py-1.5">
-                  <img
-                    src={business.logoUrl}
-                    alt={business.logoAlt || business.name}
-                    className="h-8 w-auto max-w-[135px] object-contain sm:h-11 sm:max-w-[190px]"
-                  />
-                </div>
-              ) : (
-                <div className="staky-gradient-bg flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-base font-black text-white shadow-md shadow-purple-500/20 sm:h-10 sm:w-10">
-                  {business.name.slice(0, 1)}
-                </div>
-              )}
-              <div className="hidden leading-tight sm:block">
-                <p
-                  dir="ltr"
-                  className="font-latin text-start text-sm font-extrabold tracking-tight text-slate-900"
-                >
-                  {business.name}
-                </p>
-                <p className="text-[11px] font-medium text-slate-500">
-                  {business.tagline}
-                </p>
-              </div>
-            </a>
-
-            {/* Compact Quick Anchor Nav on Desktop */}
-            <nav className="hidden items-center gap-6 text-sm font-bold text-slate-600 md:flex">
-              {visibility.showFeaturesSection && (
-                <a
-                  href="#features"
-                  className="transition-colors hover:text-purple-600"
-                >
-                  المميزات
-                </a>
-              )}
-              {visibility.showDetailsSection && (
-                <a
-                  href="#details"
-                  className="transition-colors hover:text-purple-600"
-                >
-                  تفاصيل العرض
-                </a>
-              )}
-              {visibility.showOrderSection && (
-                <a
-                  href="#order"
-                  className="transition-colors hover:text-purple-600"
-                >
-                  تواصل مع STAKY Store
-                </a>
-              )}
-            </nav>
-
-            {/* Header Mini CTA */}
-            <a
-              href="#order"
-              className="staky-gradient-bg shrink-0 whitespace-nowrap rounded-xl px-3.5 py-2 text-xs font-bold text-white shadow-md shadow-purple-500/20 transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:px-5 sm:py-2.5 sm:text-sm"
-            >
-              {product.heroCtaLabel}
-            </a>
-          </header>
-        </div>
-      )}
-
       {/* Main Hero Grid */}
-      <div className="relative z-10 mx-auto mt-10 grid max-w-7xl items-center gap-10 px-5 sm:mt-14 sm:px-8 lg:mt-14 lg:grid-cols-12 lg:gap-8">
+      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-8">
         {/* Right Column (in RTL): Product Showcase Copy & CTA */}
         <div className="order-2 text-center lg:order-1 lg:col-span-6 lg:text-start">
           {visibility.showHeroBadge && product.badge && (
