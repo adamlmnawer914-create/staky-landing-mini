@@ -29,7 +29,7 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
 
   return (
     <MotionConfig reducedMotion="user">
-      <main className="relative min-h-screen overflow-x-hidden bg-white">
+      <main className="relative min-h-screen overflow-x-clip bg-white">
         {/* Section 1: Product Hero */}
         <HeroSection config={config} />
 
@@ -56,10 +56,10 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
               whileTap={{ scale: 0.95 }}
               transition={{ type: "spring", stiffness: 360, damping: 26 }}
               className="fixed bottom-5 left-5 z-50 inline-flex items-center gap-2 rounded-full bg-gradient-to-l from-emerald-500 to-teal-500 px-5 py-3 text-sm font-extrabold text-white shadow-cta-whatsapp sm:bottom-6 sm:left-6"
-              aria-label="اطلب الآن عبر واتساب"
+              aria-label="تواصل عبر واتساب مع STAKY Store"
             >
               <MessageCircle className="h-5 w-5" />
-              <span className="hidden sm:inline">{product.heroCtaLabel}</span>
+              <span className="hidden sm:inline">اطلب صفحتك</span>
               <span className="font-latin text-xs font-black opacity-95">
                 {product.price} {product.currency}
               </span>

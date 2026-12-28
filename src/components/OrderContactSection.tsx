@@ -40,18 +40,14 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
       id="order"
       className="hero-mesh relative overflow-hidden pb-28 pt-16 sm:pb-16 md:pt-24"
     >
-      {/* Decorative subtle 3D orbs */}
-      <motion.div
+      {/* Decorative subtle 3D orbs (pure CSS GPU float) */}
+      <div
         aria-hidden="true"
-        animate={{ y: [-10, 10, -10] }}
-        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-        className="orb-3d-purple pointer-events-none absolute right-[6%] top-20 hidden h-14 w-14 rounded-full opacity-80 lg:block"
+        className="orb-3d-purple animate-orb-slow pointer-events-none absolute right-[6%] top-20 hidden h-12 w-12 rounded-full opacity-80 lg:block"
       />
-      <motion.div
+      <div
         aria-hidden="true"
-        animate={{ y: [10, -10, 10] }}
-        transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-        className="orb-3d-orange pointer-events-none absolute left-[7%] top-40 hidden h-12 w-12 rounded-full opacity-80 lg:block"
+        className="orb-3d-orange animate-orb-alt pointer-events-none absolute left-[7%] top-40 hidden h-11 w-11 rounded-full opacity-80 lg:block"
       />
 
       <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-8">
@@ -98,9 +94,9 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
             </div>
 
             {/* Price & WhatsApp CTA */}
-            <div className="flex flex-col items-center rounded-3xl border border-white/90 bg-white/70 p-6 text-center shadow-inner md:col-span-5">
+            <div className="flex flex-col items-center rounded-3xl border border-white/90 bg-white/80 p-6 text-center shadow-inner md:col-span-5">
               <p className="text-xs font-extrabold tracking-wide text-slate-500 sm:text-sm">
-                السعر الإجمالي للعرض
+                سعر باقة Landing Mini
               </p>
 
               <div className="mt-2 flex items-baseline justify-center gap-1.5">
@@ -118,20 +114,18 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
                 </p>
               )}
 
-              <motion.a
+              <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ scale: 1.03, y: -2 }}
-                whileTap={{ scale: 0.96 }}
-                className="btn-sheen relative mt-6 inline-flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-gradient-to-l from-emerald-500 via-green-500 to-teal-500 px-6 py-4 text-base font-extrabold text-white shadow-cta-whatsapp transition-shadow hover:shadow-xl sm:text-lg"
+                className="btn-sheen relative mt-6 inline-flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-gradient-to-l from-emerald-500 via-green-500 to-teal-500 px-6 py-4 text-base font-extrabold text-white shadow-cta-whatsapp transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.98] sm:text-lg"
               >
                 <MessageCircle className="h-6 w-6 fill-white/15" />
                 <span>{product.orderCtaLabel}</span>
-              </motion.a>
+              </a>
 
-              <p className="mt-3 text-[11px] font-semibold text-slate-500 sm:text-xs">
-                تفتح رسالة واتساب جاهزة باسم المنتج والسعر
+              <p dir="ltr" className="font-latin mt-3 text-xs font-bold text-slate-600">
+                +212 6 58 23 05 26
               </p>
             </div>
           </div>
@@ -227,8 +221,7 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
                 dir="ltr"
                 className="font-latin text-[11px] font-medium text-slate-400"
               >
-                © {new Date().getFullYear()} {config.business.name} — Powered by{" "}
-                <span className="font-bold text-purple-600">STAKY</span>
+                © {new Date().getFullYear()} STAKY Store — Demo Showcase
               </p>
             </motion.div>
           </footer>

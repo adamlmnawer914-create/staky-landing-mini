@@ -26,11 +26,11 @@ export function DetailsSection({ config }: DetailsSectionProps) {
       {/* Soft radial gradient washes */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-0 top-12 h-80 w-80 rounded-full bg-blue-200/20 blur-3xl"
+        className="pointer-events-none absolute right-0 top-12 h-64 w-64 rounded-full bg-blue-200/18 blur-2xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-pink-200/20 blur-3xl"
+        className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full bg-pink-200/18 blur-2xl"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">

@@ -70,11 +70,11 @@ export function FeaturesSection({ config }: FeaturesSectionProps) {
       {/* Subtle decorative floating blur orbs */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-1/3 h-64 w-64 rounded-full bg-purple-300/20 blur-3xl"
+        className="pointer-events-none absolute -right-24 top-1/3 h-56 w-56 rounded-full bg-purple-300/18 blur-2xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-24 bottom-1/4 h-64 w-64 rounded-full bg-orange-300/20 blur-3xl"
+        className="pointer-events-none absolute -left-24 bottom-1/4 h-56 w-56 rounded-full bg-orange-300/18 blur-2xl"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
