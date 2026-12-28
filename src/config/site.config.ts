@@ -9,28 +9,28 @@ import type { SiteConfig } from "@/types/config";
  * ============================================================================
  */
 export const siteConfig: SiteConfig = {
-  // 1. هوية وكالة STAKY (صاحبة النموذج التجريبي)
+  // 1. هوية وكالة STAKY Store (صاحبة النموذج التجريبي)
   business: {
-    name: "STAKY",
+    name: "STAKY Store",
     tagline: "نموذج تجريبي — باقة Landing Mini",
-    logoUrl: "/staky-logo.jpg",
+    logoUrl: "/staky-logo-wide.jpg",
     logoAlt: "STAKY — Make Ideas Move.",
     city: "المغرب • خدمة رقمية لجميع المدن",
   },
 
   // 2. بيانات العرض التجريبي (مثال حي لمنتج واحد داخل صفحة هبوط احترافية)
   product: {
-    badge: "نموذج تجريبي من أعمال STAKY",
+    badge: "نموذج تجريبي من أعمال STAKY Store",
     name: "سماعات AURA Buds Pro",
     subtitle: "نموذج حي لصفحة هبوط احترافية لمنتج واحد",
     shortDescription:
-      "هذه صفحة عرض تجريبية (Demo) من تصميم وكالة STAKY لإبراز مستوى التصميم ثلاثي الأبعاد والأنيميشن السلس الذي يحصل عليه منتجك ضمن باقة Landing Mini بسعر 350 DH.",
+      "هذه صفحة عرض تجريبية (Demo) من تصميم وكالة STAKY Store لإبراز مستوى التصميم ثلاثي الأبعاد والأنيميشن السلس الذي يحصل عليه منتجك ضمن باقة Landing Mini بسعر 350 DH.",
     price: "350",
     currency: "DH",
     oldPrice: "",
     discountLabel: "",
     heroCtaLabel: "اطلب صفحة مثل هذه",
-    orderCtaLabel: "تواصل عبر واتساب مع STAKY",
+    orderCtaLabel: "تواصل عبر واتساب مع STAKY Store",
     heroImage: {
       src: "/images/hero-product.jpg",
       alt: "عرض توضيحي لمنتج تجريبي داخل نموذج STAKY Landing Mini",
@@ -114,7 +114,7 @@ export const siteConfig: SiteConfig = {
     eyebrow: "مثال لقسم تفاصيل المنتج",
     title: "كل ما يحتاجه العميل قبل قرار الشراء",
     description:
-      "يُظهر هذا القسم كيف تجمع وكالة STAKY صور المنتج، الفوائد الأساسية، خطوات الاستخدام، ومحتويات العرض في مساحة أنيقة ومرتبة تسهّل على الزائر اتخاذ القرار.",
+      "يُظهر هذا القسم كيف تجمع وكالة STAKY Store صور المنتج، الفوائد الأساسية، خطوات الاستخدام، ومحتويات العرض في مساحة أنيقة ومرتبة تسهّل على الزائر اتخاذ القرار.",
     benefits: [
       "معرض صور تفاعلي يعرض منتجك من أكثر من زاوية بانتقالات سلسة.",
       "نقاط فوائد واضحة ومرتبة تزيد ثقة الزائر في جودة منتجك.",
@@ -152,17 +152,23 @@ export const siteConfig: SiteConfig = {
   // 5. القسم الرابع: التواصل الرسمي مع وكالة STAKY Store
   orderSection: {
     eyebrow: "أعجبك هذا النموذج؟",
-    title: "اطلب صفحة هبوط احترافية لمشروعك من STAKY",
+    title: "اطلب صفحة هبوط احترافية لمشروعك من STAKY Store",
     subtitle:
       "هذا نموذج تجريبي يعرض جودة عملنا. تواصل مباشرة مع وكالة STAKY Store عبر واتساب للحصول على صفحة خاصة بمنتجك ضمن باقة Landing Mini.",
     summaryTitle: "ملخص باقة Landing Mini",
     summaryBullets: [
-      "تصميم صفحة واحدة فاخرة لمنتج أو خدمة واحدة",
-      "تخصيص كامل بالشعار والألوان والنصوص العربية",
-      "حركات وأنيميشن سلسة لا تؤثر على سرعة التحميل",
-      "ربط فوري برقم واتساب الخاص بنشاطك التجاري",
+      "تصميم صفحة هبوط واحدة لمنتج أو خدمة واحدة.",
+      "حتى 4 أقسام رئيسية.",
+      "تصميم متجاوب مع الهواتف والحواسيب والأجهزة اللوحية.",
+      "عرض صورة المنتج أو الخدمة.",
+      "عرض السعر والمميزات الأساسية.",
+      "زر طلب أو تواصل مباشر عبر WhatsApp.",
+      "عرض معلومات الاتصال الأساسية.",
+      "تصميم بسيط وأنيق بألوان متناسقة.",
+      "سرعة تحميل جيدة.",
+      "إعدادات SEO أساسية.",
     ],
-    guaranteeNote: "نموذج عرض رسمي من STAKY • لا توجد سلة مشتريات أو متجر حقيقي هنا",
+    guaranteeNote: "نموذج عرض رسمي من STAKY Store • لا توجد سلة مشتريات أو متجر حقيقي هنا",
     whatsappNumber: "212658230526", // الرقم الرسمي المعتمد لوكالة STAKY Store
     whatsappMessageTemplate:
       "السلام عليكم STAKY Store، شاهدت النموذج التجريبي (STAKY Landing Mini) وأريد الاستفسار عن تصميم صفحة هبوط خاصة بمنتجي بسعر {price} {currency}.",
@@ -226,16 +232,16 @@ export const siteConfig: SiteConfig = {
 
   // 8. إعدادات SEO
   seo: {
-    title: "STAKY Landing Mini | نموذج صفحة هبوط احترافية",
+    title: "STAKY Store | Landing Mini — نموذج صفحة هبوط احترافية",
     description:
-      "نموذج عرض تجريبي (Demo) من تصميم وكالة STAKY لإبراز جودة صفحات الهبوط ضمن باقة Landing Mini بسعر 350 DH.",
+      "نموذج عرض تجريبي (Demo) من تصميم وكالة STAKY Store لإبراز جودة صفحات الهبوط ضمن باقة Landing Mini بسعر 350 DH.",
     siteUrl: "https://staky-landing-mini.vercel.app",
   },
 
-  // 9. تذييل STAKY الأصلي (دون تعديل الشعار أو العبارة)
+  // 9. تذييل STAKY Store الأصلي (دون تعديل الشعار أو العبارة)
   stakyFooter: {
     logoPath: "/staky-logo.jpg",
-    creditText: "Designed & Developed by STAKY.",
+    creditText: "Designed & Developed by STAKY Store.",
     tagline: "Make Ideas Move.",
     websiteUrl: "https://staky-landing-mini.vercel.app",
   },

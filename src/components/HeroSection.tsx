@@ -42,24 +42,29 @@ export function HeroSection({ config }: HeroSectionProps) {
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
             className="glass-card flex items-center justify-between rounded-2xl px-4 py-3 sm:px-6 sm:py-3.5"
           >
-            {/* Brand Logo & Name */}
+            {/* Agency Rectangular Logo & Name (Top Right in RTL) */}
             <a href="#hero" className="flex items-center gap-3">
               {business.logoUrl ? (
-                <img
-                  src={business.logoUrl}
-                  alt={business.logoAlt || business.name}
-                  className="h-10 w-10 rounded-xl bg-white object-contain p-0.5 shadow-sm ring-1 ring-slate-100"
-                />
+                <div className="flex items-center rounded-xl bg-white px-2.5 py-1.5 shadow-sm ring-1 ring-slate-200/70">
+                  <img
+                    src={business.logoUrl}
+                    alt={business.logoAlt || business.name}
+                    className="h-9 w-auto object-contain sm:h-11"
+                  />
+                </div>
               ) : (
                 <div className="staky-gradient-bg flex h-10 w-10 items-center justify-center rounded-xl text-base font-black text-white shadow-md shadow-purple-500/20">
                   {business.name.slice(0, 1)}
                 </div>
               )}
-              <div className="leading-tight">
-                <p className="text-base font-extrabold text-slate-900 sm:text-lg">
+              <div className="hidden leading-tight sm:block">
+                <p
+                  dir="ltr"
+                  className="font-latin text-start text-sm font-extrabold tracking-tight text-slate-900"
+                >
                   {business.name}
                 </p>
-                <p className="text-[11px] font-medium text-slate-500 sm:text-xs">
+                <p className="text-[11px] font-medium text-slate-500">
                   {business.tagline}
                 </p>
               </div>
@@ -88,7 +93,7 @@ export function HeroSection({ config }: HeroSectionProps) {
                   href="#order"
                   className="transition-colors hover:text-purple-600"
                 >
-                  تواصل مع STAKY
+                  تواصل مع STAKY Store
                 </a>
               )}
             </nav>

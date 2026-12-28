@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import {
-  CheckCircle2,
   Clock,
   Mail,
   MapPin,
@@ -63,25 +62,31 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-          className="glass-card relative mx-auto mt-10 max-w-4xl overflow-hidden rounded-[2.25rem] p-6 sm:p-10"
+          className="glass-card relative mx-auto mt-10 max-w-5xl overflow-hidden rounded-[2.25rem] p-6 sm:p-10"
         >
           {/* Top STAKY Prism Bar */}
           <div className="staky-gradient-bg absolute inset-x-0 top-0 h-1.5" />
 
-          <div className="grid items-center gap-8 md:grid-cols-12">
-            {/* Summary Bullets */}
-            <div className="md:col-span-7">
+          <div className="grid items-center gap-8 lg:grid-cols-12">
+            {/* Summary Bullets (10 Package Features in balanced 2-col grid) */}
+            <div className="lg:col-span-7">
               <h3 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
                 {orderSection.summaryTitle}
               </h3>
 
-              <ul className="mt-5 space-y-3">
-                {orderSection.summaryBullets.map((item) => (
+              <p className="mt-1.5 text-sm font-bold text-purple-600">
+                المميزات المشمولة في الباقة:
+              </p>
+
+              <ul className="mt-4 grid gap-x-5 gap-y-2.5 sm:grid-cols-2">
+                {orderSection.summaryBullets.map((item, idx) => (
                   <li
                     key={item}
-                    className="flex items-start gap-3 text-sm font-bold text-slate-700 sm:text-base"
+                    className="flex items-start gap-2.5 text-sm font-bold leading-snug text-slate-700"
                   >
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-500" />
+                    <span className="font-latin mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gradient-to-tr from-purple-600 to-pink-500 text-[10px] font-black text-white shadow-sm">
+                      {idx + 1}
+                    </span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -94,7 +99,7 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
             </div>
 
             {/* Price & WhatsApp CTA */}
-            <div className="flex flex-col items-center rounded-3xl border border-white/90 bg-white/80 p-6 text-center shadow-inner md:col-span-5">
+            <div className="flex flex-col items-center rounded-3xl border border-white/90 bg-white/80 p-6 text-center shadow-inner lg:col-span-5">
               <p className="text-xs font-extrabold tracking-wide text-slate-500 sm:text-sm">
                 سعر باقة Landing Mini
               </p>
