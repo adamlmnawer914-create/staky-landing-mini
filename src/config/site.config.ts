@@ -30,11 +30,11 @@ export const siteConfig: SiteConfig = {
   },
 
   product: {
-    badge: "منتج تجريبي من LUMI Store • تطوير STAKY Store",
+    badge: "نموذج تجريبي — STAKY Landing Mini",
     name: "سماعات AURA Buds Pro",
-    subtitle: "صوت نقي وعزل ضوضاء احترافي ليومك كامل",
+    subtitle: "تصميم لاسلكي أنيق لراحتك اليومية",
     shortDescription:
-      "تجربة صوت لاسلكية فائقة مع عزل ضوضاء ذكي وبطارية تدوم حتى 30 ساعة وتصميم مريح للعمل والرياضة والسفر — نموذج عرض منتج خاص بمتجر LUMI Store.",
+      "سماعات لاسلكية بتصميم مدمج وعصري مع علبة شحن أنيقة، مثالية للاستخدام اليومي والتنقل — نموذج عرض منتج خاص بمتجر LUMI Store.",
     price: "350",
     currency: "DH",
     oldPrice: "",
@@ -63,9 +63,9 @@ export const siteConfig: SiteConfig = {
       },
     ],
     quickHighlights: [
-      { value: "30 ساعة", label: "عمر البطارية" },
-      { value: "ANC", label: "عزل ضوضاء ذكي" },
-      { value: "IPX5", label: "مقاومة للماء" },
+      { value: "تصميم لاسلكي", label: "حرية حركة كاملة" },
+      { value: "علبة شحن", label: "أنيقة وعملية" },
+      { value: "حجم مدمج", label: "سهل الحمل يومياً" },
     ],
   },
 

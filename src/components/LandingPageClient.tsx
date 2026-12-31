@@ -171,14 +171,15 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
               )}
             </nav>
 
-            {/* Header CTA (Tablet & Desktop) */}
+            {/* Header CTA — Green WhatsApp button (Tablet & Desktop, no duplicate in hero) */}
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="staky-gradient-bg hidden shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-xs font-extrabold text-white shadow-md shadow-purple-500/20 transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:inline-flex"
+              className="btn-sheen relative hidden shrink-0 items-center gap-1.5 overflow-hidden whitespace-nowrap rounded-full bg-gradient-to-l from-emerald-500 via-green-500 to-teal-500 px-4 py-2 text-xs font-extrabold text-white shadow-cta-whatsapp transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:inline-flex"
             >
-              {product.heroCtaLabel}
+              <MessageCircle className="h-3.5 w-3.5" />
+              <span>{product.heroCtaLabel}</span>
             </a>
           </div>
         </header>

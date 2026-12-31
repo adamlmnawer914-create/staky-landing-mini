@@ -45,36 +45,10 @@ export function HeroSection({ config }: HeroSectionProps) {
               initial="hidden"
               animate="visible"
               variants={fadeUp}
-              className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full border border-purple-200/80 bg-white/90 px-4 py-1.5 text-xs font-bold text-slate-700 shadow-sm sm:text-sm lg:justify-start"
+              className="inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-purple-200/80 bg-white/90 px-4 py-1.5 text-xs font-bold text-purple-700 shadow-sm sm:text-sm lg:justify-start"
             >
               <Sparkles className="h-3.5 w-3.5 shrink-0 text-orange-500" />
-              {demoStore ? (
-                <>
-                  <span>
-                    منتج تجريبي من{" "}
-                    <span
-                      dir="ltr"
-                      className="font-latin inline-block font-extrabold text-slate-950"
-                    >
-                      {demoStore.name}{" "}
-                      <span className="bg-gradient-to-l from-orange-500 via-pink-500 to-indigo-500 bg-clip-text text-transparent">
-                        {demoStore.nameAccent}
-                      </span>
-                    </span>
-                  </span>
-                  <span className="text-slate-300" aria-hidden="true">
-                    •
-                  </span>
-                  <span className="text-purple-700">
-                    تطوير{" "}
-                    <span dir="ltr" className="font-latin inline-block font-extrabold">
-                      STAKY Store
-                    </span>
-                  </span>
-                </>
-              ) : (
-                <span className="text-purple-700">{product.badge}</span>
-              )}
+              <span>{product.badge}</span>
             </motion.div>
           )}
 
@@ -126,7 +100,7 @@ export function HeroSection({ config }: HeroSectionProps) {
             </div>
           </motion.div>
 
-          {/* Primary WhatsApp CTA Buttons */}
+          {/* Action Buttons: Green WhatsApp CTA on mobile only (avoids duplicate with Header CTA on desktop) */}
           <motion.div
             custom={0.28}
             initial="hidden"
@@ -138,7 +112,7 @@ export function HeroSection({ config }: HeroSectionProps) {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-sheen relative inline-flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-gradient-to-l from-emerald-500 via-green-500 to-teal-500 px-8 py-4 text-base font-extrabold text-white shadow-cta-whatsapp transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.98] sm:w-auto sm:text-lg"
+              className="btn-sheen relative inline-flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-gradient-to-l from-emerald-500 via-green-500 to-teal-500 px-8 py-4 text-base font-extrabold text-white shadow-cta-whatsapp transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.98] sm:hidden"
             >
               <MessageCircle className="h-5 w-5" />
               <span>{product.heroCtaLabel}</span>
@@ -147,7 +121,7 @@ export function HeroSection({ config }: HeroSectionProps) {
             {visibility.showDetailsSection && (
               <a
                 href="#details"
-                className="glass-card inline-flex w-full items-center justify-center gap-2 rounded-2xl px-7 py-4 text-base font-bold text-slate-700 transition-all duration-200 hover:-translate-y-0.5 hover:text-purple-700 active:scale-[0.98] sm:w-auto"
+                className="glass-card inline-flex w-full items-center justify-center gap-2 rounded-2xl px-7 py-3.5 text-base font-bold text-slate-700 transition-all duration-200 hover:-translate-y-0.5 hover:text-purple-700 active:scale-[0.98] sm:w-auto"
               >
                 عرض المنتج
               </a>
@@ -234,7 +208,7 @@ export function HeroSection({ config }: HeroSectionProps) {
             </span>
             <div className="text-start leading-tight">
               <p className="text-xs font-extrabold text-slate-900">
-                عزل ضوضاء ذكي
+                تصميم لاسلكي أنيق
               </p>
               <p className="text-[10px] font-semibold text-slate-500">
                 متوفر لدى LUMI Store
