@@ -34,26 +34,26 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
 
   return (
     <MotionConfig reducedMotion="user">
-      {/* Fixed Top Navigation Bar — Dual-Brand Pill matching reference layout */}
+      {/* Fixed Top Navigation Bar — Compact Dual-Brand Pill */}
       {visibility.showHeaderBrand && (
-        <header className="fixed inset-x-0 top-0 z-50 px-3 pt-2.5 sm:px-6 sm:pt-3.5">
-          <div className="mx-auto flex max-w-7xl items-center justify-center gap-3 sm:justify-between sm:gap-4">
-            {/* Dual-Brand Pill Container: LUMI Store (right) | STAKY Store (left) */}
+        <header className="fixed inset-x-0 top-0 z-50 px-2.5 pt-2 sm:px-5 sm:pt-2.5">
+          <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 sm:justify-between sm:gap-3">
+            {/* Compact Dual-Brand Pill: LUMI Store (right) | STAKY Store (left) */}
             <a
               href="#hero"
-              className="flex w-full max-w-[460px] items-center justify-between gap-2.5 rounded-full border border-slate-200/90 bg-white/95 px-2.5 py-1.5 shadow-[0_10px_30px_-14px_rgba(124,58,237,0.22)] backdrop-blur-md transition-shadow duration-200 hover:shadow-[0_14px_34px_-14px_rgba(124,58,237,0.28)] sm:w-auto sm:max-w-none sm:justify-start sm:gap-4 sm:px-4 sm:py-2"
-              aria-label="LUMI Store — صفحة هبوط تجريبية من تصميم STAKY Store"
+              className="flex w-full max-w-[390px] items-center justify-between gap-2 rounded-full border border-slate-200/90 bg-white/95 px-2 py-1 shadow-[0_6px_20px_-10px_rgba(124,58,237,0.18)] backdrop-blur-md transition-shadow duration-200 hover:shadow-[0_10px_24px_-10px_rgba(124,58,237,0.24)] sm:w-auto sm:max-w-none sm:justify-start sm:gap-3 sm:px-3 sm:py-1.5"
+              aria-label="LUMI Store — صفحة هبوط تجريبية من تطوير STAKY Store"
             >
               {/* Demo Store Brand (Right side in RTL) */}
               {demoStore && (
-                <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+                <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
                   {/* LUMI Store Gradient Shopping Bag Icon */}
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 via-fuchsia-500 to-orange-400 shadow-[0_8px_18px_-8px_rgba(168,85,247,0.6)] sm:h-12 sm:w-12">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 via-fuchsia-500 to-orange-400 shadow-[0_6px_14px_-6px_rgba(168,85,247,0.55)] sm:h-9 sm:w-9 sm:rounded-[11px]">
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
                       aria-hidden="true"
-                      className="h-5 w-5 text-white sm:h-6 sm:w-6"
+                      className="h-4 w-4 text-white sm:h-[18px] sm:w-[18px]"
                     >
                       <path
                         d="M7.5 8.5V7a4.5 4.5 0 0 1 9 0v1.5"
@@ -74,10 +74,10 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
                     </svg>
                   </div>
 
-                  <div className="min-w-0 leading-tight">
+                  <div className="min-w-0 leading-[1.15]">
                     <p
                       dir="ltr"
-                      className="font-latin flex items-baseline gap-1 text-end text-sm font-black tracking-tight text-slate-950 sm:text-lg"
+                      className="font-latin flex items-baseline gap-0.5 text-end text-xs font-black tracking-tight text-slate-950 sm:text-sm"
                     >
                       <span>{demoStore.name}</span>
                       {demoStore.nameAccent && (
@@ -86,7 +86,7 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
                         </span>
                       )}
                     </p>
-                    <p className="truncate text-[10px] font-semibold text-slate-500 sm:text-xs">
+                    <p className="truncate text-[9px] font-semibold text-slate-500 sm:text-[10px]">
                       {demoStore.subtitle}
                     </p>
                   </div>
@@ -97,14 +97,14 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
               {demoStore && (
                 <span
                   aria-hidden="true"
-                  className="h-8 w-px shrink-0 bg-slate-200 sm:h-10"
+                  className="h-6 w-px shrink-0 bg-slate-200 sm:h-7"
                 />
               )}
 
               {/* Agency Brand (Left side in RTL) — Preserving STAKY Logo & Package Info */}
-              <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+              <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
                 {stakySquareLogo ? (
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-0.5 shadow-sm sm:h-12 sm:w-12">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-200/80 bg-white p-0.5 shadow-sm sm:h-9 sm:w-9 sm:rounded-[11px]">
                     <img
                       src={stakySquareLogo}
                       alt={business.logoAlt || business.name}
@@ -112,19 +112,19 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
                     />
                   </div>
                 ) : (
-                  <div className="staky-gradient-bg flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl text-base font-black text-white shadow-md shadow-purple-500/20 sm:h-12 sm:w-12">
+                  <div className="staky-gradient-bg flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-sm font-black text-white shadow-sm sm:h-9 sm:w-9 sm:rounded-[11px]">
                     {business.name.slice(0, 1)}
                   </div>
                 )}
 
-                <div className="min-w-0 leading-tight">
+                <div className="min-w-0 leading-[1.15]">
                   <p
                     dir="ltr"
-                    className="font-latin text-end text-[13px] font-black tracking-tight text-slate-900 sm:text-[15px]"
+                    className="font-latin text-end text-[11px] font-black tracking-tight text-slate-900 sm:text-[13px]"
                   >
                     {business.name}
                   </p>
-                  <p className="truncate text-[10px] font-semibold text-slate-500 sm:text-xs">
+                  <p className="truncate text-[9px] font-semibold text-slate-500 sm:text-[10px]">
                     <span>{taglineText}</span>
                     {taglinePrice && (
                       <>
@@ -144,7 +144,7 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
             </a>
 
             {/* Compact Quick Anchor Nav on Desktop */}
-            <nav className="hidden items-center gap-6 rounded-full border border-slate-200/80 bg-white/90 px-6 py-2.5 text-sm font-bold text-slate-600 shadow-sm backdrop-blur-md lg:flex">
+            <nav className="hidden items-center gap-5 rounded-full border border-slate-200/80 bg-white/90 px-5 py-2 text-xs font-bold text-slate-600 shadow-sm backdrop-blur-md lg:flex">
               {visibility.showFeaturesSection && (
                 <a
                   href="#features"
@@ -171,12 +171,12 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
               )}
             </nav>
 
-            {/* Header CTA (Tablet & Desktop — mobile uses hero & floating CTA so dual-brand pill stays crisp) */}
+            {/* Header CTA (Tablet & Desktop) */}
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="staky-gradient-bg hidden shrink-0 whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-extrabold text-white shadow-md shadow-purple-500/20 transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:inline-flex"
+              className="staky-gradient-bg hidden shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-xs font-extrabold text-white shadow-md shadow-purple-500/20 transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:inline-flex"
             >
               {product.heroCtaLabel}
             </a>

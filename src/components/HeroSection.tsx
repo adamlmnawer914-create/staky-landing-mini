@@ -30,7 +30,7 @@ export function HeroSection({ config }: HeroSectionProps) {
   return (
     <section
       id="hero"
-      className="hero-mesh relative overflow-x-clip pb-16 pt-28 sm:pt-32 md:pb-24 md:pt-36"
+      className="hero-mesh relative overflow-x-clip pb-16 pt-20 sm:pt-24 md:pb-20 md:pt-28"
     >
       {/* Pure CSS GPU-friendly 3D Orbs */}
       <HeroFloatingOrbs />
@@ -51,7 +51,7 @@ export function HeroSection({ config }: HeroSectionProps) {
               {demoStore ? (
                 <>
                   <span>
-                    صفحة هبوط تجريبية لمتجر{" "}
+                    منتج تجريبي من{" "}
                     <span
                       dir="ltr"
                       className="font-latin inline-block font-extrabold text-slate-950"
@@ -66,9 +66,9 @@ export function HeroSection({ config }: HeroSectionProps) {
                     •
                   </span>
                   <span className="text-purple-700">
-                    من تصميم{" "}
+                    تطوير{" "}
                     <span dir="ltr" className="font-latin inline-block font-extrabold">
-                      STAKY
+                      STAKY Store
                     </span>
                   </span>
                 </>
@@ -234,10 +234,10 @@ export function HeroSection({ config }: HeroSectionProps) {
             </span>
             <div className="text-start leading-tight">
               <p className="text-xs font-extrabold text-slate-900">
-                جاهزة للاستخدام
+                عزل ضوضاء ذكي
               </p>
               <p className="text-[10px] font-semibold text-slate-500">
-                زر WhatsApp مباشر
+                متوفر لدى LUMI Store
               </p>
             </div>
           </motion.div>

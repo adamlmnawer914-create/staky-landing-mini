@@ -30,11 +30,11 @@ export const siteConfig: SiteConfig = {
   },
 
   product: {
-    badge: "نموذج تجريبي من تصميم STAKY لمتجر LUMI Store",
+    badge: "منتج تجريبي من LUMI Store • تطوير STAKY Store",
     name: "سماعات AURA Buds Pro",
-    subtitle: "نموذج صفحة هبوط نظيفة وسريعة لمنتج واحد",
+    subtitle: "صوت نقي وعزل ضوضاء احترافي ليومك كامل",
     shortDescription:
-      "صفحة واحدة متجاوبة بالكامل مع الهواتف، جاهزة للاستخدام بعد التسليم، بتصميم نظيف ومتناسق مع ألوان العميل وزر طلب مباشر عبر WhatsApp.",
+      "تجربة صوت لاسلكية فائقة مع عزل ضوضاء ذكي وبطارية تدوم حتى 30 ساعة وتصميم مريح للعمل والرياضة والسفر — نموذج عرض منتج خاص بمتجر LUMI Store.",
     price: "350",
     currency: "DH",
     oldPrice: "",
@@ -63,9 +63,9 @@ export const siteConfig: SiteConfig = {
       },
     ],
     quickHighlights: [
-      { value: "350 DH", label: "السعر الثابت" },
-      { value: "24–48 ساعة", label: "مدة التنفيذ" },
-      { value: "WhatsApp", label: "طلب مباشر" },
+      { value: "30 ساعة", label: "عمر البطارية" },
+      { value: "ANC", label: "عزل ضوضاء ذكي" },
+      { value: "IPX5", label: "مقاومة للماء" },
     ],
   },
 
