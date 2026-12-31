@@ -24,13 +24,13 @@ const fadeUp = {
 };
 
 export function HeroSection({ config }: HeroSectionProps) {
-  const { product, visibility } = config;
+  const { demoStore, product, visibility } = config;
   const whatsappUrl = buildWhatsAppUrl(config);
 
   return (
     <section
       id="hero"
-      className="hero-mesh relative overflow-x-clip pb-16 pt-24 sm:pt-28 md:pb-24 md:pt-32"
+      className="hero-mesh relative overflow-x-clip pb-16 pt-28 sm:pt-32 md:pb-24 md:pt-36"
     >
       {/* Pure CSS GPU-friendly 3D Orbs */}
       <HeroFloatingOrbs />
@@ -45,10 +45,36 @@ export function HeroSection({ config }: HeroSectionProps) {
               initial="hidden"
               animate="visible"
               variants={fadeUp}
-              className="inline-flex items-center gap-2 rounded-full border border-purple-200/80 bg-white/90 px-4 py-1.5 text-xs font-bold text-purple-700 shadow-sm sm:text-sm"
+              className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full border border-purple-200/80 bg-white/90 px-4 py-1.5 text-xs font-bold text-slate-700 shadow-sm sm:text-sm lg:justify-start"
             >
-              <Sparkles className="h-3.5 w-3.5 text-orange-500" />
-              <span>{product.badge}</span>
+              <Sparkles className="h-3.5 w-3.5 shrink-0 text-orange-500" />
+              {demoStore ? (
+                <>
+                  <span>
+                    صفحة هبوط تجريبية لمتجر{" "}
+                    <span
+                      dir="ltr"
+                      className="font-latin inline-block font-extrabold text-slate-950"
+                    >
+                      {demoStore.name}{" "}
+                      <span className="bg-gradient-to-l from-orange-500 via-pink-500 to-indigo-500 bg-clip-text text-transparent">
+                        {demoStore.nameAccent}
+                      </span>
+                    </span>
+                  </span>
+                  <span className="text-slate-300" aria-hidden="true">
+                    •
+                  </span>
+                  <span className="text-purple-700">
+                    من تصميم{" "}
+                    <span dir="ltr" className="font-latin inline-block font-extrabold">
+                      STAKY
+                    </span>
+                  </span>
+                </>
+              ) : (
+                <span className="text-purple-700">{product.badge}</span>
+              )}
             </motion.div>
           )}
 
@@ -180,6 +206,19 @@ export function HeroSection({ config }: HeroSectionProps) {
                 decoding="async"
                 className="h-full w-full object-cover"
               />
+
+              {/* Clear Store Ownership Label inside Product Card */}
+              {demoStore && (
+                <div className="glass-pill absolute right-3 top-3 z-10 inline-flex items-center gap-2 rounded-full px-3 py-1.5 sm:right-4 sm:top-4 sm:px-3.5">
+                  <span
+                    aria-hidden="true"
+                    className="h-2.5 w-2.5 rounded-full bg-gradient-to-br from-indigo-500 via-fuchsia-500 to-orange-400 shadow-sm"
+                  />
+                  <span className="text-[11px] font-bold text-slate-700 sm:text-xs">
+                    {demoStore.productOwnerLabel || `منتج من ${demoStore.name} ${demoStore.nameAccent ?? ""}`}
+                  </span>
+                </div>
+              )}
             </div>
           </motion.div>
 

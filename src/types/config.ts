@@ -76,6 +76,17 @@ export interface ContactItem {
   icon: "phone" | "mail" | "map" | "clock" | "truck" | "shield";
 }
 
+export interface DemoStoreConfig {
+  /** Demo store brand name (main bold part, e.g. "LUMI") */
+  name: string;
+  /** Optional accented suffix rendered with gradient (e.g. "Store") */
+  nameAccent?: string;
+  /** Short subtitle shown beneath the demo store name */
+  subtitle: string;
+  /** Short label explaining that the showcased product belongs to this store */
+  productOwnerLabel?: string;
+}
+
 export interface SiteConfig {
   /** Merchant / Client business information */
   business: {
@@ -86,6 +97,9 @@ export interface SiteConfig {
     logoAlt?: string;
     city?: string;
   };
+
+  /** Optional demo store showcased in the dual-brand header & hero */
+  demoStore?: DemoStoreConfig;
 
   /** Single product or service showcase */
   product: {

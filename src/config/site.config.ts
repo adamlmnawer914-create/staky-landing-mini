@@ -22,8 +22,15 @@ export const siteConfig: SiteConfig = {
     city: "المغرب",
   },
 
+  demoStore: {
+    name: "LUMI",
+    nameAccent: "Store",
+    subtitle: "متجر إلكتروني تجريبي",
+    productOwnerLabel: "منتج من متجر LUMI Store",
+  },
+
   product: {
-    badge: "نموذج تجريبي — STAKY Landing Mini",
+    badge: "نموذج تجريبي من تصميم STAKY لمتجر LUMI Store",
     name: "سماعات AURA Buds Pro",
     subtitle: "نموذج صفحة هبوط نظيفة وسريعة لمنتج واحد",
     shortDescription:
