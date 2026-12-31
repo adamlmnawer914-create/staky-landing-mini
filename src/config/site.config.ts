@@ -4,205 +4,124 @@ import type { SiteConfig } from "@/types/config";
  * ============================================================================
  * STAKY Landing Mini — Demo Showcase Configuration
  * ============================================================================
- * نموذج عرض تجريبي (Demo Landing Page) يوضح جودة التصميم والأداء
- * التي تقدمها وكالة STAKY ضمن باقة Landing Mini بسعر 350 DH.
+ * نموذج عرض تجريبي (Demo Landing Page) يلتزم حرفياً بمواصفات باقة Landing Mini:
+ * - صفحة واحدة متجاوبة بالكامل مع الهواتف.
+ * - قسم Hero + عرض المنتج + زر WhatsApp.
+ * - تصميم نظيف ومتناسق مع ألوان العميل.
+ * - الصفحة جاهزة للاستخدام بعد التسليم.
+ * - السعر المعروض: 350 DH.
+ * - مدة التنفيذ المعروضة: 24–48 ساعة.
  * ============================================================================
  */
 export const siteConfig: SiteConfig = {
-  // 1. هوية وكالة STAKY Store (صاحبة النموذج التجريبي)
   business: {
     name: "STAKY Store",
-    tagline: "نموذج تجريبي — باقة Landing Mini",
+    tagline: "باقة Landing Mini • 350 DH",
     logoUrl: "/staky-logo-wide.jpg",
     logoAlt: "STAKY — Make Ideas Move.",
-    city: "المغرب • خدمة رقمية لجميع المدن",
+    city: "المغرب",
   },
 
-  // 2. بيانات العرض التجريبي (مثال حي لمنتج واحد داخل صفحة هبوط احترافية)
   product: {
-    badge: "نموذج تجريبي من أعمال STAKY Store",
+    badge: "نموذج تجريبي — STAKY Landing Mini",
     name: "سماعات AURA Buds Pro",
-    subtitle: "نموذج حي لصفحة هبوط احترافية لمنتج واحد",
+    subtitle: "نموذج صفحة هبوط نظيفة وسريعة لمنتج واحد",
     shortDescription:
-      "هذه صفحة عرض تجريبية (Demo) من تصميم وكالة STAKY Store لإبراز مستوى التصميم ثلاثي الأبعاد والأنيميشن السلس الذي يحصل عليه منتجك ضمن باقة Landing Mini بسعر 350 DH.",
+      "صفحة واحدة متجاوبة بالكامل مع الهواتف، جاهزة للاستخدام بعد التسليم، بتصميم نظيف ومتناسق مع ألوان العميل وزر طلب مباشر عبر WhatsApp.",
     price: "350",
     currency: "DH",
     oldPrice: "",
     discountLabel: "",
     heroCtaLabel: "اطلب صفحة الآن",
-    orderCtaLabel: "تواصل عبر واتساب مع STAKY Store",
+    orderCtaLabel: "اطلب صفحة الآن عبر WhatsApp",
     heroImage: {
       src: "/images/hero-product.jpg",
-      alt: "عرض توضيحي لمنتج تجريبي داخل نموذج STAKY Landing Mini",
+      alt: "عرض المنتج التجريبي داخل نموذج STAKY Landing Mini",
     },
     galleryImages: [
       {
         src: "/images/hero-product.jpg",
         alt: "الواجهة الرئيسية للمنتج التجريبي",
-        caption: "مثال لعرض المنتج الرئيسي بإبراز بصري فاخر",
+        caption: "عرض المنتج الرئيسي بجودة عالية",
       },
       {
         src: "/images/detail-closeup.jpg",
         alt: "تفاصيل المنتج عن قرب",
-        caption: "مثال لإبراز جودة وتفاصيل المنتج عن قرب",
+        caption: "إبراز تفاصيل المنتج بوضوح",
       },
       {
         src: "/images/detail-kit.jpg",
         alt: "محتويات العرض",
-        caption: "مثال لاستعراض محتويات الباقة أو العلبة بشكل مرتب",
+        caption: "عرض متكامل وجاهز للبيع على الهاتف",
       },
     ],
     quickHighlights: [
-      { value: "4 أقسام", label: "واضحة ومركّزة للبيع" },
-      { value: "سرعة عالية", label: "متجاوبة على الهاتف" },
-      { value: "RTL عربي", label: "ربط مباشر بواتساب" },
+      { value: "350 DH", label: "السعر الثابت" },
+      { value: "24–48 ساعة", label: "مدة التنفيذ" },
+      { value: "WhatsApp", label: "طلب مباشر" },
     ],
   },
 
-  // 3. القسم الثاني: مميزات التصميم وجودة العرض (4 بطاقات)
   featuresSection: {
-    eyebrow: "مثال لقسم مميزات المنتج",
-    title: "أبرز نقاط القوة بأسلوب بصري جذاب",
-    subtitle:
-      "هكذا نعرض مميزات منتجك أو خدمتك داخل بطاقات Glassmorphism ملونة ومنظمة تقنع الزائر في ثوانٍ.",
-    items: [
-      {
-        id: "anc",
-        title: "عزل ضوضاء نشط ذكي",
-        description:
-          "مثال لوصف ميزة تقنية رئيسية بأسلوب مختصر وواضح يبرز القيمة الحقيقية للمشتري.",
-        icon: "volume",
-        gradientFrom: "#7C3AED",
-        gradientTo: "#3B82F6",
-        tag: "تقنية ANC",
-      },
-      {
-        id: "battery",
-        title: "بطارية تدوم 40 ساعة",
-        description:
-          "عرض الأرقام القوية والمواصفات الأساسية بطريقة بصرية سريعة القراءة على الهاتف.",
-        icon: "battery",
-        gradientFrom: "#EC4899",
-        gradientTo: "#8B5CF6",
-        tag: "أداء يومي",
-      },
-      {
-        id: "spatial",
-        title: "صوت مكاني محيطي 3D",
-        description:
-          "تدرجات لونية وأيقونات متناسقة مع هوية العلامة التجارية ترفع من قيمة المنتج.",
-        icon: "sparkles",
-        gradientFrom: "#F97316",
-        gradientTo: "#EC4899",
-        tag: "جودة عالية",
-      },
-      {
-        id: "connect",
-        title: "تفاعل فوري وتصميم خفيف",
-        description:
-          "تجربة تصفح سلسة وأنيميشن مدروس لا يبطئ الصفحة ويحافظ على سرعة الفتح.",
-        icon: "zap",
-        gradientFrom: "#F59E0B",
-        gradientTo: "#F97316",
-        tag: "سريع وخفيف",
-      },
-    ],
+    eyebrow: "",
+    title: "",
+    subtitle: "",
+    items: [],
   },
 
-  // 4. القسم الثالث: تفاصيل النموذج التجريبي
   detailsSection: {
-    eyebrow: "مثال لقسم تفاصيل المنتج",
-    title: "كل ما يحتاجه العميل قبل قرار الشراء",
+    eyebrow: "عرض المنتج",
+    title: "صفحة واحدة جاهزة للبيع والتسليم",
     description:
-      "يُظهر هذا القسم كيف تجمع وكالة STAKY Store صور المنتج، الفوائد الأساسية، خطوات الاستخدام، ومحتويات العرض في مساحة أنيقة ومرتبة تسهّل على الزائر اتخاذ القرار.",
+      "نموذج بسيط وواضح يعرض المنتج مع الصور الأساسية، السعر، مدة التنفيذ، وزر تواصل مباشر عبر WhatsApp.",
     benefits: [
-      "معرض صور تفاعلي يعرض منتجك من أكثر من زاوية بانتقالات سلسة.",
-      "نقاط فوائد واضحة ومرتبة تزيد ثقة الزائر في جودة منتجك.",
-      "متوافق تماماً مع الهواتف الذكية والأجهزة اللوحية والحواسيب.",
-      "مخصص بالكامل بشعارك وألوانك ونصوصك العربية ورابط واتساب الخاص بك.",
+      "صفحة واحدة متجاوبة بالكامل مع الهواتف.",
+      "قسم Hero + عرض المنتج + زر WhatsApp.",
+      "تصميم نظيف ومتناسق مع ألوان العميل.",
+      "الصفحة جاهزة للاستخدام بعد التسليم.",
+      "السعر المعروض: 350 DH.",
+      "مدة التنفيذ المعروضة: 24–48 ساعة.",
     ],
-    usageTitle: "مثال لخطوات الاستخدام",
-    usageSteps: [
-      {
-        number: "01",
-        title: "أرسل تفاصيل منتجك",
-        description: "تشاركنا الصور، السعر، المميزات، ورقم واتساب الخاص بنشاطك.",
-      },
-      {
-        number: "02",
-        title: "نصمم صفحتك الاحترافية",
-        description: "نبني صفحة هبوط سريعة بـ 4 أقسام أنيقة ومتناسقة مع هويتك.",
-      },
-      {
-        number: "03",
-        title: "استقبل طلباتك مباشرة",
-        description: "ننشر الصفحة برابط جاهز لتستقبل رسائل العملاء على واتساب.",
-      },
-    ],
-    contentsTitle: "محتويات باقة Landing Mini",
-    boxContents: [
-      { label: "صفحة هبوط كاملة لمنتج أو خدمة واحدة", quantity: "4 أقسام" },
-      { label: "تصميم عصري 3D Glassmorphism", quantity: "مخصص" },
-      { label: "أنيميشن احترافي وخفيف الأداء", quantity: "مشمول" },
-      { label: "توافق كامل مع الهاتف والـ RTL", quantity: "100%" },
-      { label: "ربط مباشر بأزرار WhatsApp", quantity: "جاهز" },
-    ],
+    usageTitle: "",
+    usageSteps: [],
+    contentsTitle: "",
+    boxContents: [],
   },
 
-  // 5. القسم الرابع: التواصل الرسمي مع وكالة STAKY Store
   orderSection: {
-    eyebrow: "أعجبك هذا النموذج؟",
-    title: "اطلب صفحة هبوط احترافية لمشروعك من STAKY Store",
-    subtitle:
-      "هذا نموذج تجريبي يعرض جودة عملنا. تواصل مباشرة مع وكالة STAKY Store عبر واتساب للحصول على صفحة خاصة بمنتجك ضمن باقة Landing Mini.",
-    summaryTitle: "ملخص باقة Landing Mini",
+    eyebrow: "مواصفات الباقة",
+    title: "كل ما تحصل عليه في Landing Mini",
+    subtitle: "تواصل مباشرة مع STAKY Store عبر WhatsApp لتنفيذ صفحتك خلال 24–48 ساعة.",
+    summaryTitle: "باقة Landing Mini",
     summaryBullets: [
-      "تصميم صفحة هبوط واحدة لمنتج أو خدمة واحدة.",
-      "حتى 4 أقسام رئيسية.",
-      "تصميم متجاوب مع الهواتف والحواسيب والأجهزة اللوحية.",
-      "عرض صورة المنتج أو الخدمة.",
-      "عرض السعر والمميزات الأساسية.",
-      "زر طلب أو تواصل مباشر عبر WhatsApp.",
-      "عرض معلومات الاتصال الأساسية.",
-      "تصميم بسيط وأنيق بألوان متناسقة.",
-      "سرعة تحميل جيدة.",
-      "إعدادات SEO أساسية.",
+      "صفحة واحدة متجاوبة بالكامل مع الهواتف.",
+      "قسم Hero + عرض المنتج + زر WhatsApp.",
+      "تصميم نظيف ومتناسق مع ألوان العميل.",
+      "الصفحة جاهزة للاستخدام بعد التسليم.",
+      "السعر المعروض: 350 DH.",
+      "مدة التنفيذ المعروضة: 24–48 ساعة.",
     ],
-    guaranteeNote: "نموذج عرض رسمي من STAKY Store • لا توجد سلة مشتريات أو متجر حقيقي هنا",
-    whatsappNumber: "212658230526", // الرقم الرسمي المعتمد لوكالة STAKY Store
+    guaranteeNote: "مدة التنفيذ: 24–48 ساعة • جاهزة للاستخدام فور التسليم",
+    whatsappNumber: "212658230526",
     whatsappMessageTemplate:
-      "السلام عليكم STAKY Store، شاهدت النموذج التجريبي (STAKY Landing Mini) وأريد الاستفسار عن تصميم صفحة هبوط خاصة بمنتجي بسعر {price} {currency}.",
+      "السلام عليكم STAKY Store، أريد طلب باقة Landing Mini بسعر {price} {currency} (مدة التنفيذ: 24–48 ساعة).",
     contacts: [
       {
         id: "phone",
-        label: "واتساب وهاتف STAKY Store",
+        label: "WhatsApp والهاتف",
         value: "+212 6 58 23 05 26",
         href: "tel:+212658230526",
         icon: "phone",
       },
       {
-        id: "whatsapp",
-        label: "تواصل سريع",
-        value: "WhatsApp مباشر",
-        href: "https://wa.me/212658230526",
-        icon: "shield",
-      },
-      {
-        id: "city",
-        label: "نطاق الخدمة",
-        value: "المغرب • خدمة رقمية لجميع المدن",
-        icon: "map",
-      },
-      {
-        id: "hours",
-        label: "نوع الصفحة",
-        value: "نموذج عرض تجريبي (Demo)",
+        id: "time",
+        label: "مدة التنفيذ",
+        value: "24–48 ساعة",
         icon: "clock",
       },
     ],
   },
 
-  // 6. ألوان هوية STAKY
   theme: {
     primary: "#7C3AED",
     secondary: "#2563EB",
@@ -214,31 +133,28 @@ export const siteConfig: SiteConfig = {
     textSecondary: "#475569",
   },
 
-  // 7. التحكم في إظهار أو إخفاء الأقسام والعناصر
   visibility: {
     showHeaderBrand: true,
     showHeroBadge: true,
     showOldPrice: false,
     showHeroStats: true,
-    showFeaturesSection: true,
+    showFeaturesSection: false,
     showDetailsSection: true,
-    showUsageSteps: true,
-    showBoxContents: true,
+    showUsageSteps: false,
+    showBoxContents: false,
     showOrderSection: true,
     showContactCards: true,
     showFloatingOrderButton: true,
     showStakyFooter: true,
   },
 
-  // 8. إعدادات SEO
   seo: {
-    title: "STAKY Store | Landing Mini — نموذج صفحة هبوط احترافية",
+    title: "STAKY Store | Landing Mini — 350 DH",
     description:
-      "نموذج عرض تجريبي (Demo) من تصميم وكالة STAKY Store لإبراز جودة صفحات الهبوط ضمن باقة Landing Mini بسعر 350 DH.",
+      "نموذج Landing Mini من STAKY Store: صفحة واحدة متجاوبة بالكامل مع الهواتف، قسم Hero + عرض المنتج + زر WhatsApp، بسعر 350 DH ومدة تنفيذ 24–48 ساعة.",
     siteUrl: "https://staky-landing-mini.vercel.app",
   },
 
-  // 9. تذييل STAKY Store الأصلي (دون تعديل الشعار أو العبارة)
   stakyFooter: {
     logoPath: "/staky-logo.jpg",
     creditText: "Designed & Developed by STAKY Store.",

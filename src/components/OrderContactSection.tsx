@@ -75,14 +75,14 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
               </h3>
 
               <p className="mt-1.5 text-sm font-bold text-purple-600">
-                المميزات المشمولة في الباقة:
+                المواصفات المشمولة:
               </p>
 
-              <ul className="mt-4 grid gap-x-5 gap-y-2.5 sm:grid-cols-2">
+              <ul className="mt-4 space-y-3">
                 {orderSection.summaryBullets.map((item, idx) => (
                   <li
                     key={item}
-                    className="flex items-start gap-2.5 text-sm font-bold leading-snug text-slate-700"
+                    className="flex items-start gap-2.5 text-sm font-bold leading-snug text-slate-700 sm:text-base"
                   >
                     <span className="font-latin mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gradient-to-tr from-purple-600 to-pink-500 text-[10px] font-black text-white shadow-sm">
                       {idx + 1}
@@ -101,7 +101,7 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
             {/* Price & WhatsApp CTA */}
             <div className="flex flex-col items-center rounded-3xl border border-white/90 bg-white/80 p-6 text-center shadow-inner lg:col-span-5">
               <p className="text-xs font-extrabold tracking-wide text-slate-500 sm:text-sm">
-                سعر باقة Landing Mini
+                السعر المعروض
               </p>
 
               <div className="mt-2 flex items-baseline justify-center gap-1.5">
@@ -111,6 +111,11 @@ export function OrderContactSection({ config }: OrderContactSectionProps) {
                 <span className="font-latin text-xl font-extrabold text-slate-700">
                   {product.currency}
                 </span>
+              </div>
+
+              <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-purple-50 px-3.5 py-1 text-xs font-extrabold text-purple-700">
+                <Clock className="h-3.5 w-3.5" />
+                <span>مدة التنفيذ: 24–48 ساعة</span>
               </div>
 
               {visibility.showOldPrice && product.oldPrice && (

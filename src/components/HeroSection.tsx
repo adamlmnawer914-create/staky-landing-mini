@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowLeft, CheckCircle2, Sparkles } from "lucide-react";
+import { Clock, MessageCircle, Sparkles } from "lucide-react";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import type { SiteConfig } from "@/types/config";
 import { HeroFloatingOrbs } from "./FloatingOrbs";
 
@@ -23,7 +24,8 @@ const fadeUp = {
 };
 
 export function HeroSection({ config }: HeroSectionProps) {
-  const { business, product, visibility } = config;
+  const { product, visibility } = config;
+  const whatsappUrl = buildWhatsAppUrl(config);
 
   return (
     <section
@@ -73,7 +75,7 @@ export function HeroSection({ config }: HeroSectionProps) {
             {product.shortDescription}
           </motion.p>
 
-          {/* Price Block (Demo Sample / Package Reference) */}
+          {/* Price & Turnaround Block */}
           <motion.div
             custom={0.22}
             initial="hidden"
@@ -82,7 +84,7 @@ export function HeroSection({ config }: HeroSectionProps) {
             className="mt-6 flex flex-wrap items-center justify-center gap-3 lg:justify-start"
           >
             <div className="glass-card inline-flex items-baseline gap-1.5 rounded-2xl px-5 py-2.5">
-              <span className="text-xs font-bold text-slate-500">سعر الباقة:</span>
+              <span className="text-xs font-bold text-slate-500">السعر:</span>
               <span className="font-latin text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
                 {product.price}
               </span>
@@ -91,21 +93,14 @@ export function HeroSection({ config }: HeroSectionProps) {
               </span>
             </div>
 
-            {visibility.showOldPrice && product.oldPrice && (
-              <div className="flex items-center gap-2">
-                <span className="font-latin text-lg font-semibold text-slate-400 line-through">
-                  {product.oldPrice} {product.currency}
-                </span>
-                {product.discountLabel && (
-                  <span className="rounded-full bg-gradient-to-l from-orange-500 to-pink-500 px-3 py-1 text-xs font-extrabold text-white shadow-sm">
-                    {product.discountLabel}
-                  </span>
-                )}
-              </div>
-            )}
+            <div className="glass-card inline-flex items-center gap-2 rounded-2xl px-4 py-3 text-sm font-extrabold text-slate-800">
+              <Clock className="h-4 w-4 text-purple-600" />
+              <span>مدة التنفيذ:</span>
+              <span className="staky-gradient-text font-black">24–48 ساعة</span>
+            </div>
           </motion.div>
 
-          {/* Primary CTA Buttons */}
+          {/* Primary WhatsApp CTA Buttons */}
           <motion.div
             custom={0.28}
             initial="hidden"
@@ -114,11 +109,13 @@ export function HeroSection({ config }: HeroSectionProps) {
             className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start"
           >
             <a
-              href="#order"
-              className="btn-sheen staky-gradient-bg relative inline-flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl px-9 py-4 text-base font-extrabold text-white shadow-cta transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.98] sm:w-auto sm:text-lg"
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-sheen relative inline-flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-gradient-to-l from-emerald-500 via-green-500 to-teal-500 px-8 py-4 text-base font-extrabold text-white shadow-cta-whatsapp transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.98] sm:w-auto sm:text-lg"
             >
+              <MessageCircle className="h-5 w-5" />
               <span>{product.heroCtaLabel}</span>
-              <ArrowLeft className="h-5 w-5" />
             </a>
 
             {visibility.showDetailsSection && (
@@ -126,7 +123,7 @@ export function HeroSection({ config }: HeroSectionProps) {
                 href="#details"
                 className="glass-card inline-flex w-full items-center justify-center gap-2 rounded-2xl px-7 py-4 text-base font-bold text-slate-700 transition-all duration-200 hover:-translate-y-0.5 hover:text-purple-700 active:scale-[0.98] sm:w-auto"
               >
-                اكتشف تفاصيل النموذج
+                عرض المنتج
               </a>
             )}
           </motion.div>
@@ -194,14 +191,14 @@ export function HeroSection({ config }: HeroSectionProps) {
             className="glass-pill absolute -right-1 top-6 z-20 hidden items-center gap-2 rounded-2xl px-3.5 py-2.5 sm:flex md:right-0"
           >
             <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-500 text-white shadow-sm">
-              <CheckCircle2 className="h-4 w-4" />
+              <MessageCircle className="h-4 w-4" />
             </span>
             <div className="text-start leading-tight">
               <p className="text-xs font-extrabold text-slate-900">
-                نموذج جاهز للعرض
+                جاهزة للاستخدام
               </p>
               <p className="text-[10px] font-semibold text-slate-500">
-                Live Agency Demo
+                زر WhatsApp مباشر
               </p>
             </div>
           </motion.div>
@@ -216,10 +213,10 @@ export function HeroSection({ config }: HeroSectionProps) {
             <span className="orb-3d-orange h-6 w-6 rounded-full" />
             <div className="text-start leading-tight">
               <p className="text-xs font-extrabold text-slate-900">
-                أداء خفيف وسريع
+                مدة التنفيذ
               </p>
-              <p className="text-[10px] font-semibold text-slate-500">
-                متجاوب على الهاتف
+              <p className="text-[10px] font-bold text-purple-600">
+                24–48 ساعة
               </p>
             </div>
           </motion.div>

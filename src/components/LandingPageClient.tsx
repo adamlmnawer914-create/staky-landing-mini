@@ -74,7 +74,7 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
                   href="#details"
                   className="transition-colors hover:text-purple-600"
                 >
-                  تفاصيل العرض
+                  عرض المنتج
                 </a>
               )}
               {visibility.showOrderSection && (
@@ -82,14 +82,16 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
                   href="#order"
                   className="transition-colors hover:text-purple-600"
                 >
-                  تواصل مع STAKY Store
+                  السعر والتواصل
                 </a>
               )}
             </nav>
 
             {/* Header CTA */}
             <a
-              href="#order"
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="staky-gradient-bg shrink-0 whitespace-nowrap rounded-xl px-3.5 py-2 text-xs font-extrabold text-white shadow-md shadow-purple-500/20 transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] sm:px-5 sm:py-2.5 sm:text-sm"
             >
               {product.heroCtaLabel}
