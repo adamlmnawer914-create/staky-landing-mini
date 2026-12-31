@@ -144,7 +144,7 @@ export function LandingPageClient({ config }: LandingPageClientProps) {
             </a>
 
             {/* Compact Quick Anchor Nav on Desktop */}
-            <nav className="hidden items-center gap-5 rounded-full border border-slate-200/80 bg-white/90 px-5 py-2 text-xs font-bold text-slate-600 shadow-sm backdrop-blur-md lg:flex">
+            <nav className="hidden items-center gap-7 rounded-full border border-slate-200/80 bg-white/90 px-7 py-2.5 text-sm font-bold text-slate-600 shadow-sm backdrop-blur-md lg:flex lg:translate-x-6">
               {visibility.showFeaturesSection && (
                 <a
                   href="#features"
