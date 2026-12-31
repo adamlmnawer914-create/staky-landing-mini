@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Clock, MessageCircle, Sparkles } from "lucide-react";
+import { MessageCircle, Sparkles } from "lucide-react";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import type { SiteConfig } from "@/types/config";
 import { HeroFloatingOrbs } from "./FloatingOrbs";
@@ -75,34 +75,9 @@ export function HeroSection({ config }: HeroSectionProps) {
             {product.shortDescription}
           </motion.p>
 
-          {/* Price & Turnaround Block */}
-          <motion.div
-            custom={0.22}
-            initial="hidden"
-            animate="visible"
-            variants={fadeUp}
-            className="mt-6 flex flex-wrap items-center justify-center gap-3 lg:justify-start"
-          >
-            <div className="glass-card inline-flex items-baseline gap-1.5 rounded-2xl px-5 py-2.5">
-              <span className="text-xs font-bold text-slate-500">السعر:</span>
-              <span className="font-latin text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-                {product.price}
-              </span>
-              <span className="font-latin text-base font-bold text-purple-600">
-                {product.currency}
-              </span>
-            </div>
-
-            <div className="glass-card inline-flex items-center gap-2 rounded-2xl px-4 py-3 text-sm font-extrabold text-slate-800">
-              <Clock className="h-4 w-4 text-purple-600" />
-              <span>مدة التنفيذ:</span>
-              <span className="staky-gradient-text font-black">24–48 ساعة</span>
-            </div>
-          </motion.div>
-
           {/* Action Buttons: Green WhatsApp CTA on mobile only (avoids duplicate with Header CTA on desktop) */}
           <motion.div
-            custom={0.28}
+            custom={0.22}
             initial="hidden"
             animate="visible"
             variants={fadeUp}
@@ -226,10 +201,10 @@ export function HeroSection({ config }: HeroSectionProps) {
             <span className="orb-3d-orange h-6 w-6 rounded-full" />
             <div className="text-start leading-tight">
               <p className="text-xs font-extrabold text-slate-900">
-                مدة التنفيذ
+                علبة شحن أنيقة
               </p>
               <p className="text-[10px] font-bold text-purple-600">
-                24–48 ساعة
+                حجم مدمج وعملي
               </p>
             </div>
           </motion.div>
